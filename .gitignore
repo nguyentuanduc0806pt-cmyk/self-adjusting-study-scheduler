@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Database & local secrets
+*.db
+*.sqlite3
+.env
+.env.local
+
+# Frontend (Node / React / Next.js)
+node_modules/
+dist/
+.next/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
